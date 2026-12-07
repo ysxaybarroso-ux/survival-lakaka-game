@@ -113,8 +113,8 @@ the next things i want to make are:
 
 # 07/12/2026 3:32pm heyyy WELL WELL WELL DRAWING AND OPTIMIZING! (sometimes lost)
 ## recently i've been carry on the optimization of the game and try my best to get motivation
-### In fact i'm reaching a scale where i feel like swiming in a big dark oceans i keep learning but it can feel hard o get motivation sometimes so i can sometimes end by going to sleep as i can't follow ( a good thing at the end as i learn to take care of me!!) 
-## I've start making videos!! i wanted to wait as much as i can to show my game but i was to pressed to show my friends (oupsi)
+#### In fact i'm reaching a scale where i feel like swiming in a big dark ocean i keep learning but it can feel hard to get motivation sometimes so i can sometimes end by going to sleep as i can't follow ( a good thing at the end as i learn to take care of me!!) 
+### I've start making videos!! i wanted to wait as much as i can to show my game but i was to pressed to show the game to  my friends (oupsi)
 *anyways it will maybe help me build a community around it*
 
 __so what i have i done!__
@@ -132,8 +132,8 @@ __so what i have i done!__
    	* for now the one that use it is the __Deer and the Enemy__ (not the player because he's to different *and tuff tho*)
    	* it do the main function and then other node had a script with
    	* ~~~
-   	* extend Creature
-   	* ~~~
+   	   extend Creature
+   	 ~~~
 * __make the and pivot for the player katana__
   	* i just modify the animation for each player anim on th hand_anim
 * __the drawing!!!__

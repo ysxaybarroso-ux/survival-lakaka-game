@@ -131,7 +131,7 @@ __so what i have i done!__
 	* the creature.gd i a script to __optimize most of the animals and living character body2d__
    	* for now the one that use it is the __Deer and the Enemy__ (not the player because he's to different *and tuff tho*)
    	* it do the main function and then other node had a script with
-   	* ~~~
+     ~~~
    	   extend Creature
    	 ~~~
 * __make the and pivot for the player katana__

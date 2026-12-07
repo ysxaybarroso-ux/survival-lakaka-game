@@ -109,3 +109,47 @@ the next things i want to make are:
 * the bags and chest system
 * if i have time the temperature bar
 #### have a good day!!
+
+
+# 07/12/2026 3:32pm heyyy WELL WELL WELL DRAWING AND OPTIMIZING! (sometimes lost)
+## recently i've been carry on the optimization of the game and try my best to get motivation
+### In fact i'm reaching a scale where i feel like swiming in a big dark oceans i keep learning but it can feel hard o get motivation sometimes so i can sometimes end by going to sleep as i can't follow ( a good thing at the end as i learn to take care of me!!) 
+## I've start making videos!! i wanted to wait as much as i can to show my game but i was to pressed to show my friends (oupsi)
+*anyways it will maybe help me build a community around it*
+
+__so what i have i done!__
+* __the player attack system__:
+	*  __not all done__ i only make the __draw__ but  __not the attack__  system
+ 	*  the __knockback system implanted__ it will be usefull for the colision(already started view below)
+  	* fix the __anim__ because the __attack and draw__ are an __exeption__ for the animation controller(view below)
+* __review the animation system__ :
+	* i create __function__ for __changing state and to get direction__ for animation
+ 	* the __hand_anim and player_anim__ now has __exeption__ for the __draw and attack__ state
+* __a change in the collision!__
+  	* i was bored of my __playe going thought the deer__ or when he got __sticky collision with the enemy__. In fact i learn 	i was using the 2d platformer collision system in godot so i change this and created a "weight" system that impact the 		knockback (put a continusiouly knockback)
+*__the creature.gd__
+	* the creature.gd i a script to __optimize most of the animals and living character body2d__
+   	* for now the one that use it is the __Deer and the Enemy__ (not the player because he's to different *and tuff tho*)
+   	* it do the main function and then other node had a script with
+   	* ~~~
+   	* extend Creature
+   	* ~~~
+* __make the and pivot for the player katana__
+  	* i just modify the animation for each player anim on th hand_anim
+* __the drawing!!!__
+  	* the deer animation (not finish but near from the end 32 draw)
+  	* the player draw anim ( 36 draw)
+  	* i pass a lot of time on drawing i hope it will not downgrade too much my project ("on hackclub phantom" for those who 	don't know JOIN HACKCLUB DAYUM
+ 
+### for the next session!
+
+try to respect this objective list hehe (sorry i try to respect it as i can )
+
+* try to implement the npj dialogue 
+* the dialogue manager ui
+* another item like a club or an lbd
+* if i got time the craft system!
+
+#### sorry i dont write much about personal pov i'm quite busy sorryy
+#### take care till the next post hehe more and more these day in France AND ALL OVER THE WORLD i hope you're having a great day!
+  

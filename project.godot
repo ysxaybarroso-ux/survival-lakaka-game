@@ -19,6 +19,7 @@ config/icon="uid://lbbka4gm5gie"
 
 InventoryManager="*res://Inventory/inventory.tscn"
 ItemDB="*uid://c1s62smqj5raf"
+SaveManager="*uid://dv1l8m7hwo376"
 
 [display]
 
@@ -26,6 +27,7 @@ window/size/viewport_width=1920
 window/size/viewport_height=1080
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+mouse_cursor/custom_image="uid://cpduj5rsexjvc"
 
 [editor_plugins]
 
@@ -38,6 +40,8 @@ inventory_slots=""
 enemy=""
 aggresive_animals=""
 human=""
+player=" for player"
+saveable="to be save as a node in save manager"
 
 [input]
 

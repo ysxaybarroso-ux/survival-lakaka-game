@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://bxkg24cxus0l1" path="res://Assets/rock_one.png" id="4_1l0tm"]
 [ext_resource type="PackedScene" uid="uid://cwfckr7vao8k6" path="res://Inventory/Item/food/mushroom.tscn" id="4_vbux8"]
 [ext_resource type="PackedScene" uid="uid://2o1gdsn72ct2" path="res://Scenes/interactible/wildlife/bushes.tscn" id="8_v158k"]
+[ext_resource type="PackedScene" uid="uid://byxuhlmm73lsr" path="res://Inventory/Item/equipment/katana.tscn" id="9_8wk17"]
 [ext_resource type="PackedScene" uid="uid://du18blmkyjutb" path="res://Inventory/Item/material/stone.tscn" id="9_h4fw4"]
 [ext_resource type="PackedScene" uid="uid://devcuj32wjt2x" path="res://Inventory/Item/material/card_board.tscn" id="10_ldgsr"]
 [ext_resource type="PackedScene" uid="uid://luh6ahj82i8" path="res://Inventory/Item/useable/fire_cracker.tscn" id="10_rku1e"]
@@ -419,15 +420,15 @@ position = Vector2(-123, 288)
 position = Vector2(24, 208)
 
 [node name="Stone2" parent="material/stone" unique_id=2145297335 instance=ExtResource("9_h4fw4")]
-position = Vector2(-14, 216)
+position = Vector2(-16, 210)
 
 [node name="Sprite2D" parent="material/stone/Stone2" index="0" unique_id=870029156]
-position = Vector2(75.999985, -7.999996)
+position = Vector2(-7.6293945e-06, 3.8146973e-06)
 scale = Vector2(1.0625, 0.9374999)
 region_rect = Rect2(95.26123, 0.14934039, 32.354248, 32.02884)
 
-[node name="CollisionShape2D" parent="material/stone/Stone2" index="1" unique_id=118829858]
-position = Vector2(76, -8)
+[node name="Katana" parent="material/stone/Stone2" unique_id=892135209 instance=ExtResource("9_8wk17")]
+position = Vector2(0, -33)
 
 [node name="FireCracker" type="Node2D" parent="material" unique_id=2073168386]
 

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c4qd0kio3mrs2" path="res://Inventory/Item/Item.gd" id="1_fwble"]
 [ext_resource type="Texture2D" uid="uid://6v4rblh0xa4x" path="res://Assets/object/food/mushroom_icon.png" id="1_rq3yn"]
-[ext_resource type="Resource" uid="uid://cgfewdumanev6" path="res://Inventory/Item/tres/food/mushroom.tres" id="2_tm77g"]
+[ext_resource type="Resource" uid="uid://cgfewdumanev6" path="res://Inventory/Item/tres/mushroom.tres" id="2_tm77g"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ir14n"]
 radius = 10.049875

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://byxuhlmm73lsr"]
+
+[ext_resource type="Script" uid="uid://c4qd0kio3mrs2" path="res://Inventory/Item/Item.gd" id="1_0dcc7"]
+[ext_resource type="Resource" uid="uid://crhhm8mfjy1q5" path="res://Inventory/Item/tres/katana.tres" id="2_t8vws"]
+[ext_resource type="Texture2D" uid="uid://bdlrfmomw4jmh" path="res://Assets/object/equipment/katana.png" id="3_n8iv2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_b2fcf"]
+radius = 14.0
+
+[node name="Katana" type="Area2D" unique_id=892135209]
+script = ExtResource("1_0dcc7")
+data = ExtResource("2_t8vws")
+item_name = "Katana"
+weapon_type = "2_hand_sword"
+amount = 150
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=133374044]
+position = Vector2(-3.5762787e-07, 3.5762787e-07)
+scale = Vector2(0.625, 0.5625)
+texture = ExtResource("3_n8iv2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=772017895]
+shape = SubResource("CircleShape2D_b2fcf")

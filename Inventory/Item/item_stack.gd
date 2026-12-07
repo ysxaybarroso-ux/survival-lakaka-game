@@ -12,8 +12,3 @@ func _init(_data: ItemData, _amount: int = 1) -> void:
 
 func to_dict() -> Dictionary:
 	return {"id":data.id, "amount":amount,"uses_left": uses_left}
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass

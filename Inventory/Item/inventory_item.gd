@@ -26,27 +26,26 @@ func _ready() -> void:
 	super()
 	self.fill_style = StyleBoxFlat.new()
 	self.texture_use.add_theme_stylebox_override("fill", fill_style)
+	refresh()
 
-func _process(_delta):
+func _on_amount_changed() -> void:
+	refresh()
+
+func refresh() -> void:
+	if not is_node_ready():
+		return
 	self.texture_use.max_value = max_use
 	self.texture_use.value = amount
+	
 	self.sprite.texture = self.icon
-	var ratio = 0.0 
-	if max_use > 0:
-		ratio = float(amount) / max_use
-	else: 
-		ratio = 0.0
-	fill_style.bg_color = Color.RED.lerp(Color.GREEN, ratio)
 	self.set_sprite_size_to(sprite, Vector2(42, 42))
-	if is_stackable:
-		self.label.text = str(self.amount)
-	else:
-		label.visible = false
-	if type != "Equipment" or max_use == 0:
-		self.texture_use.visible = false
-	else:
-		self.texture_use.visible = true
-
+	
+	self.label.text = str(self.amount) 
+	self.label.visible = self.is_stackable > 0
+	
+	var ratio = float(amount) / max_use if max_use >0 else 0.0
+	fill_style.bg_color = Color.RED.lerp(Color.GREEN, ratio)
+	texture_use.visible = type == "Equipment" and max_use > 0
 
 
 func set_sprite_size_to(target: Sprite2D, size: Vector2):

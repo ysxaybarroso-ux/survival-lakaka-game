@@ -186,7 +186,8 @@ radius = 10.049875
 size = Vector2(12, 9)
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_kq6tp"]
-height = 107.0
+radius = 48.0
+height = 114.0
 
 [sub_resource type="Animation" id="Animation_cs1oe"]
 resource_name = "down"
@@ -308,16 +309,18 @@ _data = {
 &"up": SubResource("Animation_bddga")
 }
 
-[node name="Crs_Simple" type="CharacterBody2D" unique_id=565501534 groups=["enemy"]]
+[node name="Crs_Simple" type="CharacterBody2D" unique_id=565501534 groups=["enemy", "saveable"]]
 collision_layer = 4
-collision_mask = 2
+collision_mask = 3
+motion_mode = 1
 script = ExtResource("2_cs1oe")
 sensibility = Dictionary[String, bool]({
+"blunt": true,
 "electricity": true,
 "fire": true,
-"poison": true,
-"water": false
+"poison": true
 })
+weight = 0.5
 
 [node name="wake_up_zone" type="Area2D" parent="." unique_id=1940555927]
 position = Vector2(0, -12)

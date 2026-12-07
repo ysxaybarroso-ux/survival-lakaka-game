@@ -10,6 +10,7 @@ id = "taser"
 display_name = "Taser"
 icon = ExtResource("2_17cik")
 hand_icon = ExtResource("1_uxpwa")
+use_anim = "point "
 type = "Equipment"
 effect = "Stun"
 effect_amount = 3

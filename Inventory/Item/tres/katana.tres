@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://crhhm8mfjy1q5"]
+
+[ext_resource type="Texture2D" uid="uid://bdlrfmomw4jmh" path="res://Assets/object/equipment/katana.png" id="1_kifv7"]
+[ext_resource type="Script" uid="uid://bue4y8mvon5lf" path="res://Inventory/Item/item_data.gd" id="1_lvptv"]
+[ext_resource type="Texture2D" uid="uid://ckllpsy0s5b4m" path="res://Assets/Player/ammo/katana.png" id="1_oqg0m"]
+
+[resource]
+script = ExtResource("1_lvptv")
+id = "Katana"
+display_name = "Katana"
+icon = ExtResource("1_kifv7")
+hand_icon = ExtResource("1_oqg0m")
+use_anim = "slash"
+needs_draw = true
+punch_force = 5
+combo_length = 3
+anim_name = "katana"
+stack_size = 0
+type = "Equipment"
+effect = "sword"
+effect_amount = 4
+weapon_type = "2_hand_sword"
+max_use = 150
+metadata/_custom_type_script = "uid://bue4y8mvon5lf"

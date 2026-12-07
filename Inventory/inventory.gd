@@ -26,14 +26,17 @@ func _ready() -> void:
 	visible = false
 
 func add_item_from_data(item: Item) -> bool:
+	var path = str(item.get_path())
 	var stack = item.to_stack()
 	var ok = add_item(item)
-	if ok and  stack != null:
-		for slot in slots:
-			if slot.item and slot.item.item_name == stack.data.display_name and slot.stack == null:
-				slot.item.stack = stack
-				print("slot rempli")
-				break
+	if ok :
+		SaveManager.picked_items.append(path) 
+		if stack != null:
+			for slot in slots:
+				if slot.item and slot.item.item_name == stack.data.display_name and slot.stack == null:
+					slot.item.stack = stack
+					print("slot rempli")
+					break
 	return ok
 func _on_slot_input(which: InventorySlot, actions: InventorySlot.InventorySlotAction):
 	if not InventoryManager.selected_item:
@@ -100,7 +103,7 @@ func add_item(item: Item) -> bool:
 			return true
 	_item.free()
 	return false
-		
+
 func retrieve_item(_item_name : String , amount: int) -> Item:
 	for slot in slots:
 		if slot.item and slot.item.item_name == _item_name:

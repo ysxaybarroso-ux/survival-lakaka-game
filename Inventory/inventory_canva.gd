@@ -6,7 +6,7 @@ var is_open := false
 @warning_ignore("unused_signal")
 signal item_used(effect: String, amount: int) 
 @warning_ignore("unused_signal")
-signal equipment_used(item_name : String , effect: String , amount: int)
+signal equipment_used(item_name : String , effect: String , amount: int, punch_force : int )
 var equipped_slot: int = -1
 var selected_item = null 
 var selected_origin: InventorySlot = null
@@ -78,10 +78,10 @@ func load_save_data(entries : Array) ->void:
 		if e["container"] == "Inventory":
 			slot = inventory.slots[int(e["slot"])]
 		else:
-			slot = hotbar_grid.get_children(int(e["slot"]))
-			var item : InventoryItem = inventory.inventory_item_scene.instantiate()
-			item.set_data(data.display_name,data.icon, data.stack_size > 1, int(e["amount"]),data.effect, data.effect_amount, data.type, data.hand_icon,data.weapon_type, data.max_use)
-			item.stack = ItemDB.new(data, int(e["amount"]))
-			item.stack.uses_left = int(e["uses_left"])
-			slot.item = item
-			slot.update_slot()
+			slot = hotbar_grid.get_child(int(e["slot"]))
+		var item : InventoryItem = inventory.inventory_item_scene.instantiate()
+		item.set_data(data.display_name,data.icon, data.stack_size > 1, int(e["amount"]),data.effect, data.effect_amount, data.type, data.hand_icon,data.weapon_type, data.max_use)
+		item.stack = ItemStack.new(data, int(e["amount"]))
+		item.stack.uses_left = int(e["uses_left"])
+		slot.item = item
+		slot.update_slot()

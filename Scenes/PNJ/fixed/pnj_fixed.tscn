@@ -20,11 +20,11 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kvhnc"]
+size = Vector2(34, 27)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kq6tp"]
 size = Vector2(18, 25)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_kvhnc"]
-size = Vector2(30, 25)
 
 [node name="Pnj_fixed" type="StaticBody2D" unique_id=1806501109]
 script = ExtResource("1_1mx5x")
@@ -32,10 +32,6 @@ script = ExtResource("1_1mx5x")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1970597209]
 position = Vector2(0, 3)
 sprite_frames = SubResource("SpriteFrames_hnoby")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D" unique_id=1323631755]
-position = Vector2(0, 2.5)
-shape = SubResource("RectangleShape2D_kq6tp")
 
 [node name="Dialogue_Bubble" type="Control" parent="." unique_id=1771596030]
 layout_mode = 3
@@ -65,11 +61,18 @@ theme_override_constants/paragraph_spacing = 2
 theme_override_constants/shadow_offset_x = 0
 theme_override_fonts/font = ExtResource("4_w4gqq")
 theme_override_font_sizes/font_size = 2
-text = "keep blow up those bastard "
+text = "abonne twa!"
 autowrap_mode = 3
 
 [node name="interact_area" type="Area2D" parent="." unique_id=1029262916]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="interact_area" unique_id=913571150]
-position = Vector2(0, 16.5)
+position = Vector2(0, 17.5)
 shape = SubResource("RectangleShape2D_kvhnc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1323631755]
+position = Vector2(0, 5.5)
+shape = SubResource("RectangleShape2D_kq6tp")
+
+[connection signal="body_entered" from="interact_area" to="." method="_on_interact_area_body_entered"]
+[connection signal="body_exited" from="interact_area" to="." method="_on_interact_area_body_exited"]

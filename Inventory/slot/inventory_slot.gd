@@ -57,6 +57,7 @@ func remove_item():
 	item.free()
 	item = null
 	update_slot()
+	InventoryManager.equipped_changed.emit(InventoryManager.equipped_slot)
 	
 	
 func _on_texture_button_gui_input(event: InputEvent) -> void:
@@ -82,6 +83,7 @@ func select_item() -> InventoryItem:
 		tmp_item.reparent(inventory) 
 		self.item = null
 		tmp_item.z_index = 128
+		InventoryManager.equipped_changed.emit(InventoryManager.equipped_slot)
 	return tmp_item
 	
 func deselect_item(new_item: InventoryItem) -> InventoryItem:
@@ -92,6 +94,7 @@ func deselect_item(new_item: InventoryItem) -> InventoryItem:
 		new_item.reparent(self)
 		self.item = new_item
 		self.item.z_index = 64 
+		InventoryManager.equipped_changed.emit(InventoryManager.equipped_slot)
 		return null
 	else : 
 		if has_same_item(new_item):
@@ -99,6 +102,7 @@ func deselect_item(new_item: InventoryItem) -> InventoryItem:
 			if self.item.stack != null:
 				self.item.stack.amount = self.item.amount
 			new_item.free()
+			InventoryManager.equipped_changed.emit(InventoryManager.equipped_slot)
 			return null
 		else:
 			new_item.reparent(self)
@@ -107,6 +111,7 @@ func deselect_item(new_item: InventoryItem) -> InventoryItem:
 			self.item = new_item
 			new_item.z_index = 64
 			tmp_item.z_index = 128
+			InventoryManager.equipped_changed.emit(InventoryManager.equipped_slot)
 			return tmp_item
 
 func split_item() -> InventoryItem:
@@ -150,7 +155,7 @@ func use_item() -> void:
 		if item.stack != null:
 			useable = item.stack.uses_left > 0
 		if useable:
-			InventoryManager.equipment_used.emit(item.item_name,item.effect, item.effect_amount)
+			InventoryManager.equipment_used.emit(item.item_name,item.effect, item.effect_amount, item.stack.data.punch_force if item.stack != null else 0)
 			item.amount -=1
 			if item.stack != null :
 				item.stack.uses_left -= 1

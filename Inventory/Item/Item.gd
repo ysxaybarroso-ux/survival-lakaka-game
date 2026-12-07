@@ -3,14 +3,21 @@ class_name Item
 @export var data: ItemData
 @export var item_name : String = ""
 @export var icon : Texture
-@export var amount :int 
+		
 @export var max_use: int
 @export var hand_icon : Texture
 @export var is_stackable : int = 0
 @export_enum("Consumable", "Equipment") var type : String = ""
-@export_enum("Thirst", "Hunger","Stun") var effect: String = ""
+@export_enum("Thirst", "Hunger","Stun","sword") var effect: String = ""
 @export var effect_amount: int = 0
 @export_enum("none","2_hand_sword", "1_hand_sword", "2_hand_gun", "1_hand_gun", "launcher","knife", "grenade") var weapon_type : String 
+
+@export var amount :int = 0:
+	set(value):
+		amount = value
+		_on_amount_changed()
+func _on_amount_changed() -> void:
+	pass
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	add_to_group("Items")

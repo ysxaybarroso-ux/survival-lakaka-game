@@ -5,9 +5,9 @@
 [node name="InventoryItem" type="Control" unique_id=90391522 node_paths=PackedStringArray("texture_use", "sprite", "label")]
 layout_mode = 3
 anchor_right = 0.058000002
-anchor_bottom = 0.108
+anchor_bottom = 0.097
 offset_right = 0.18399811
-offset_bottom = -11.984001
+offset_bottom = -0.104003906
 script = ExtResource("1_a1wiy")
 texture_use = NodePath("ProgressBar")
 sprite = NodePath("Sprite2D")
@@ -17,11 +17,19 @@ label = NodePath("Label")
 position = Vector2(0, -5)
 
 [node name="Label" type="Label" parent="." unique_id=1667347329]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.245
+anchor_top = 0.36900002
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 15.6717205
+offset_top = 14.381935
+offset_right = -16.543999
+offset_bottom = -19.655998
 
 [node name="ProgressBar" type="ProgressBar" parent="." unique_id=1995533306]
+visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.49300003

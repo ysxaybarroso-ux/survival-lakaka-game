@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c4qd0kio3mrs2" path="res://Inventory/Item/Item.gd" id="1_68yfd"]
 [ext_resource type="Texture2D" uid="uid://b4efxjr7w4m3c" path="res://Assets/object/equipment/taser.png" id="2_37vmf"]
-[ext_resource type="Resource" uid="uid://ku68kvqh3iev" path="res://Inventory/Item/tres/equipement/taser.tres" id="2_l5gje"]
+[ext_resource type="Resource" uid="uid://ku68kvqh3iev" path="res://Inventory/Item/tres/taser.tres" id="2_l5gje"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ir14n"]
 
